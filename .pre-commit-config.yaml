@@ -1,0 +1,12 @@
+repos:
+- repo: https://github.com/kynan/nbstripout
+  # pin to a stable tag (no leading 'v' in this repo's tags) so pre-commit can checkout reliably
+  rev: 0.9.0
+  hooks:
+    - id: nbstripout
+- repo: https://github.com/mwouts/jupytext
+  rev: v1.19.1
+  hooks:
+    - id: jupytext
+      args: ["--sync"]   # optional; can be used to validate pairing
+# Add other repos/hooks (black, flake8, detect-secrets, etc.) as needed
